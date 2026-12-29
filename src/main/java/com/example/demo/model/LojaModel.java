@@ -32,6 +32,7 @@ private Long id;
     @Column(nullable = false, updatable = false)
     private LocalDateTime dataCadastro;
 protected LojaModel() {
+
 }
 @PrePersist
 protected void onCreate() {
@@ -45,5 +46,56 @@ public Long getId() {
 public String getRazaoSocial() {
         return razaoSocial;
     }
+public void setRazaoSocial(String razaoSocial) {
+        this.razaoSocial = razaoSocial;
+    }
+
+public String getNomeFantasia() {
+        return nomeFantasia;
+    }
+    public void setNomeFantasia(String nomeFantasia) {
+        this.nomeFantasia = nomeFantasia;
+    }
+public String getSenha() {
+        return senha;
+    }
+    public void setSenha(String senha) {
+        this.senha = senha;
+    }
+public String getCnpj() {
+        return cnpj;
+    }
+    public void setCnpj(String cnpj) {
+        this.cnpj = cnpj;
+    }
+public String getEmail() {
+        return email;
+    }
+public void setEmail(String email) {
+        this.email = email;
+    }
+
+public String getTelefone() {
+        return telefone;
+    }
+    public void setTelefone(String telefone) {
+        this.telefone = telefone;
+    }
+public String getResponsavel() {
+        return responsavel;
+    }
+    public void setResponsavel(String responsavel) {
+        this.responsavel = responsavel;
+    }
+public String getEndereco() {
+        return endereco;
+    }
+    public void setEndereco(String endereco) {
+        this.endereco = endereco;
+    }
+public LocalDateTime getDataCadastro() {
+        return dataCadastro;
+    }
+    
 
 }
