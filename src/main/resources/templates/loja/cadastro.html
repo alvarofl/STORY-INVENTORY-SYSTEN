@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR"
+      xmlns:th="http://www.thymeleaf.org">
+//esse xmlns é necessário para que o Thymeleaf funcione corretamente no HTML. Ele define o namespace do Thymeleaf, permitindo que você use os atributos específicos do Thymeleaf, como th:action, th:object, th:field, etc., em seu código HTML.
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Cadastro de Loja</title>
+        <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<h1>cadastro da loja</h1>
+    <p th2:if="${cadastro feito com suceço!}"></p>
+    <form th:action="@{/lojas/cadastro}"
+          th:object="${lojaCadastroDTO}"
+          method="post">
+
+        <label>Razão Social</label>
+        <input type="text" th:field="*{razaoSocial}">
+        <span th:errors="*{razaoSocial}"></span>
+
+        <br><br>
+
+        <label>Nome Fantasia</label>
+        <input type="text" th:field="*{nomeFantasia}">
+        <span th:errors="*{nomeFantasia}"></span>
+
+        <br><br>
+
+        <label>CNPJ</label>
+        <input type="text" th:field="*{cnpj}">
+        <span th:errors="*{cnpj}"></span>
+
+        <br><br>
+
+        <label>E-mail</label>
+        <input type="email" th:field="*{email}">
+        <span th:errors="*{email}"></span>
+
+        <br><br>
+
+        <label>Telefone</label>
+        <input type="text" th:field="*{telefone}">
+
+        <br><br>
+
+        <label>Responsável</label>
+        <input type="text" th:field="*{responsavel}">
+
+        <br><br>
+
+        <label>Endereço</label>
+        <input type="text" th:field="*{endereco}">
+
+        <br><br>
+
+        <button type="submit">Cadastrar Loja</button>
+
+    </form>
+
+
+
+</body>
+</html>  
